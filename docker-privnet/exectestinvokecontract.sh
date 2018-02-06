@@ -16,14 +16,10 @@ if (( $# == 1 )); then
    strsearch=`echo "contract $lhash" | xxd -p -c 256`
    strinvoke=`echo "testinvoke $lhash" | xxd -p -c 256`
 
-   #echo "exit: $strexit"
-   #python3 unsafeprompt.py -p -e $stropen,$strimport,$strexit > $lhash.importout
-   #python3 unsafeprompt.py -p -e $strexit,$strimport,$strshowwallet,$strrebuild,$stropen
    python3 unsafeprompt.py -p -e $strexit,$strinvoke,$strshowwallet,$strrebuild,$stropen
 
+   echo "TESTINVOKE OUTPUT:"
    cat $lhash.invoke
-
-   #strcmd="python3 unsafeprompt.py -p -e "
 fi
 
 #example: ./execimportcontract.sh M2ZlMTY2ZTczMzIwYTVlZDNmZTg0YTFkNjhlMmRlMmE2YTk1YmJiZAo=
