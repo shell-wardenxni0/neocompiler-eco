@@ -1,2 +1,3 @@
 #!/bin/bash
-docker build -t neo-compiler-privnet-with-gas:2.7.3 .
+CONTAINER_NAME="neo-compiler-neo-python"
+docker build -t $CONTAINER_NAME:0.6.9 .

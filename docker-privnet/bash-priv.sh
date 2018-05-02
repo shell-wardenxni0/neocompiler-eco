@@ -1,4 +1,4 @@
-CONTAINER_NAME="neo-compiler-privnet-with-gas"
+CONTAINER_NAME="neo-compiler-neo-python"
 DOCKERPRIV=$(docker ps -aqf name=$CONTAINER_NAME)
 
 if [ -z ${DOCKERPRIV+x} ]; then 
